@@ -1,0 +1,64 @@
+{
+  "name": "@bipopush/react-native",
+  "version": "0.3.4",
+  "description": "BipoPush React Native SDK — signed, compressed OTA updates with binary patches (iOS and Android)",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "BipoPush <contact@bipopush.com> (https://bipopush.com)",
+  "homepage": "https://bipopush.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bipopush/react-native.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bipopush/react-native/issues",
+    "email": "contact@bipopush.com"
+  },
+  "keywords": [
+    "react-native",
+    "expo",
+    "ota",
+    "over-the-air",
+    "code-push",
+    "updates"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "react-native": "dist/index.js",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./codepush": {
+      "types": "./dist/compat/codepush.d.ts",
+      "default": "./dist/compat/codepush.js"
+    },
+    "./expo-updates": {
+      "types": "./dist/compat/expo-updates.d.ts",
+      "default": "./dist/compat/expo-updates.js"
+    },
+    "./metro": {
+      "types": "./dist/metro.d.ts",
+      "default": "./dist/metro.js"
+    },
+    "./app.plugin.js": "./app.plugin.js",
+    "./react-native.config.js": "./react-native.config.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "ios",
+    "android",
+    "BipoPushUpdater.podspec",
+    "app.plugin.js",
+    "react-native.config.js",
+    "THIRD_PARTY_NOTICES"
+  ],
+  "peerDependencies": {
+    "react": ">=18",
+    "react-native": ">=0.74"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
