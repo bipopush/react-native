@@ -1,6 +1,6 @@
 {
   "name": "@bipopush/react-native",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "description": "BipoPush React Native SDK — signed, compressed OTA updates with binary patches (iOS and Android)",
   "license": "SEE LICENSE IN LICENSE",
   "author": "BipoPush <contact@bipopush.com> (https://bipopush.com)",
