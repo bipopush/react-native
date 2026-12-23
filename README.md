@@ -13,16 +13,30 @@ Free up to 1,000 monthly active devices, with no card. 50,000 devices cost $20 a
 ## Install
 
 ```bash
-npx @bipopush/cli login     # sign in
-npx @bipopush/cli init      # register the app (once per project)
-npx @bipopush/cli setup     # install the SDK and the native lines
+npx @bipopush/cli wizard
 ```
 
-It works for Expo and bare React Native. To do it by hand, see [Manual installation](#manual-installation).
+Run it in your app's folder. It signs you in, registers the app, installs the SDK, sets it up and lets you try an update on a simulator. It works for Expo and bare React Native.
+
+<details>
+<summary>Prefer separate commands?</summary>
+
+```bash
+npx @bipopush/cli login     # sign in with your browser
+npx @bipopush/cli init      # register the app (once per project)
+npx @bipopush/cli setup     # install the SDK and the native lines
+npx @bipopush/cli release   # publish a JavaScript update
+```
+
+Use these in scripts and AI agents too: the wizard needs a person at the terminal.
+
+</details>
+
+To do it by hand, see [Manual installation](#manual-installation).
 
 ## Usage
 
-`setup` adds this to your app root:
+The wizard adds this to your app root:
 
 ```tsx
 import { useAutoUpdate } from "@bipopush/react-native";
@@ -48,7 +62,7 @@ npx @bipopush/cli release
 
 ## Manual installation
 
-What `setup` does for you, step by step. Then add `useAutoUpdate()` as in [Usage](#usage).
+What the wizard does for you, step by step. Sign in first with `npx @bipopush/cli login`. Then add `useAutoUpdate()` as in [Usage](#usage).
 
 ### Expo
 
