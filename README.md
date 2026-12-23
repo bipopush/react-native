@@ -53,6 +53,8 @@ npx @bipopush/cli init      # adds the plugin to app.json
 npx expo prebuild
 ```
 
+If you keep your own `ios/` and `android/` folders (bare workflow), don't run prebuild: `npx @bipopush/cli setup` edits them in place.
+
 ### React Native (bare)
 
 ```bash
