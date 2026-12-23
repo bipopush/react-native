@@ -5,8 +5,9 @@
  *   const { withBipoPush } = require("@bipopush/react-native/metro");
  *   module.exports = withBipoPush(config, { codePush: true });       // react-native-code-push, RevoPush
  *   module.exports = withBipoPush(config, { expoUpdates: true });    // expo-updates
+ *   module.exports = withBipoPush(config, { stallion: true });       // react-native-stallion
  *
- * Remove the old SDK's native setup (CodePush's AppDelegate / MainApplication code, expo-updates' plugin) and
+ * Remove the old SDK's native setup (CodePush's or Stallion's AppDelegate / MainApplication code, expo-updates' plugin) and
  * run `npx @bipopush/cli init`: only one OTA library can own the app's bundle.
  */
 type Resolver = (context: unknown, moduleName: string, platform: string | null) => unknown;
@@ -20,5 +21,6 @@ type MetroConfig = {
 export declare function withBipoPush<T extends MetroConfig>(config: T, options?: {
     codePush?: boolean;
     expoUpdates?: boolean;
+    stallion?: boolean;
 }): T;
 export {};

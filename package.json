@@ -1,7 +1,7 @@
 {
   "name": "@bipopush/react-native",
-  "version": "0.3.5",
-  "description": "BipoPush React Native SDK — signed, compressed OTA updates with binary patches (iOS and Android)",
+  "version": "0.3.6",
+  "description": "Over-the-air (OTA) updates for React Native and Expo, without waiting for App Store and Google Play approval. A CodePush and EAS Update alternative.",
   "license": "SEE LICENSE IN LICENSE",
   "author": "BipoPush <contact@bipopush.com> (https://bipopush.com)",
   "homepage": "https://bipopush.com",
@@ -19,6 +19,11 @@
     "ota",
     "over-the-air",
     "code-push",
+    "codepush",
+    "app-center",
+    "expo-updates",
+    "eas-update",
+    "hot-update",
     "updates"
   ],
   "main": "dist/index.js",
@@ -36,6 +41,10 @@
     "./expo-updates": {
       "types": "./dist/compat/expo-updates.d.ts",
       "default": "./dist/compat/expo-updates.js"
+    },
+    "./stallion": {
+      "types": "./dist/compat/stallion.d.ts",
+      "default": "./dist/compat/stallion.js"
     },
     "./metro": {
       "types": "./dist/metro.d.ts",

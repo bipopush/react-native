@@ -1,8 +1,14 @@
+[![BipoPush: OTA updates for React Native and Expo](https://bipopush.com/readme-banner.png)](https://bipopush.com)
+
 # @bipopush/react-native
 
-Over-the-air updates for React Native and Expo apps, with [BipoPush](https://bipopush.com).
+[![npm version](https://img.shields.io/npm/v/@bipopush/react-native.svg?label=npm)](https://www.npmjs.com/package/@bipopush/react-native) [![cli version](https://img.shields.io/npm/v/@bipopush/cli.svg?label=cli)](https://www.npmjs.com/package/@bipopush/cli) ![Platforms: iOS and Android](https://img.shields.io/badge/platforms-iOS%20%7C%20Android-lightgrey.svg) [![Docs](https://img.shields.io/badge/docs-app.bipopush.com-lightgrey.svg)](https://app.bipopush.com/docs) [![License: BipoPush](https://img.shields.io/badge/license-BipoPush-lightgrey.svg)](LICENSE)
 
-Ship JavaScript, image and font changes to iOS and Android without a store review. Updates are signed, only what changed is downloaded, and a bad update rolls back by itself.
+Over-the-air (OTA) updates for React Native and Expo apps, with [BipoPush](https://bipopush.com). An alternative to CodePush and EAS Update.
+
+Ship JavaScript, image and font changes to iOS and Android in minutes, without waiting for App Store and Google Play approval. Updates are signed, only what changed is downloaded, and an update that can't start rolls back by itself.
+
+Free up to 1,000 monthly active devices, with no card. 50,000 devices cost $20 a month, about 90% less than EAS Update (public prices, December 2026). [See the plans](https://bipopush.com/#pricing).
 
 ## Install
 
@@ -12,29 +18,11 @@ npx @bipopush/cli init      # register the app (once per project)
 npx @bipopush/cli setup     # install the SDK and the native lines
 ```
 
-`setup` does everything below for you. This is what it sets up, if you prefer to do it by hand.
+It works for Expo and bare React Native. To do it by hand, see [Manual installation](#manual-installation).
 
-## Expo
+## Usage
 
-Expo Go can't load native modules: use a development or release build.
-
-```bash
-npx expo install @bipopush/react-native
-npx @bipopush/cli init      # adds the plugin to app.json
-npx expo prebuild
-```
-
-## React Native (bare)
-
-```bash
-npm i @bipopush/react-native
-cd ios && pod install
-npx @bipopush/cli init      # writes your keys to Info.plist and AndroidManifest.xml
-```
-
-Add the small native hook to `AppDelegate.swift` and `MainApplication.kt`. `npx @bipopush/cli doctor` prints the exact lines for your files.
-
-## Use it
+`setup` adds this to your app root:
 
 ```tsx
 import { useAutoUpdate } from "@bipopush/react-native";
@@ -45,11 +33,35 @@ export default function App() {
 }
 ```
 
-Publish an update:
+Ship one store build with it. From then on, publish an update whenever your JavaScript changes:
 
 ```bash
 npx @bipopush/cli release
 ```
+
+## Manual installation
+
+What `setup` does for you, step by step. Then add `useAutoUpdate()` as in [Usage](#usage).
+
+### Expo
+
+Expo Go can't load native modules: use a development or release build.
+
+```bash
+npx expo install @bipopush/react-native
+npx @bipopush/cli init      # adds the plugin to app.json
+npx expo prebuild
+```
+
+### React Native (bare)
+
+```bash
+npm i @bipopush/react-native
+cd ios && pod install && cd ..
+npx @bipopush/cli init      # writes your keys to Info.plist and AndroidManifest.xml
+```
+
+Add the small native hook to `AppDelegate.swift` and `MainApplication.kt`. `npx @bipopush/cli doctor` prints the exact lines for your files.
 
 ## More
 
