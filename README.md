@@ -39,6 +39,13 @@ Ship one store build with it. From then on, publish an update whenever your Java
 npx @bipopush/cli release
 ```
 
+## Requirements
+
+- React Native 0.74 or newer, or Expo SDK 51 or newer
+- iOS 13.4 or newer, Android 7.1.1 or newer
+- On React Native 0.74 and 0.75 without Expo, keep the New Architecture off on Android (the default)
+- For Android's 16 KB memory pages, which Google Play asks for: React Native 0.77 or newer, or Expo SDK 53 or newer (the SDK itself supports them on any version)
+
 ## Manual installation
 
 What `setup` does for you, step by step. Then add `useAutoUpdate()` as in [Usage](#usage).

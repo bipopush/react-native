@@ -1,0 +1,4 @@
+{
+  "main": "../dist/compat/codepush.js",
+  "types": "../dist/compat/codepush.d.ts"
+}

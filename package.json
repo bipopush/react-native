@@ -1,6 +1,6 @@
 {
   "name": "@bipopush/react-native",
-  "version": "0.3.10",
+  "version": "0.3.11",
   "description": "Over-the-air (OTA) updates for React Native and Expo, without waiting for App Store and Google Play approval. A CodePush and EAS Update alternative.",
   "license": "SEE LICENSE IN LICENSE",
   "author": "BipoPush <contact@bipopush.com> (https://bipopush.com)",
@@ -56,6 +56,10 @@
   },
   "files": [
     "dist",
+    "codepush",
+    "expo-updates",
+    "stallion",
+    "metro",
     "ios",
     "android",
     "BipoPushUpdater.podspec",

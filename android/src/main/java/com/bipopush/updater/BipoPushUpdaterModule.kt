@@ -452,13 +452,14 @@ class BipoPushUpdaterModule(private val reactContext: ReactApplicationContext) :
   /**
    * Runs the now-active bundle. When React Native was started from the `current` symlink, the link is
    * re-pointed and the host reloads in place; when it runs the embedded bundle (first update) or goes
-   * back to it, the bundle source changes, so the app process restarts.
+   * back to it, the bundle source changes, so the app process restarts. It also restarts on the old
+   * architecture (the default up to React Native 0.75), where the ReactHost isn't the one running the app.
    */
   private fun reload(reason: String) {
     UiThreadUtil.runOnUiThread {
       val target = BipoPushStore.active
       val host = (reactContext.applicationContext as? ReactApplication)?.reactHost
-      if (BipoPushStore.startedFromFile && target != null && host != null) {
+      if (reactContext.isBridgeless && BipoPushStore.startedFromFile && target != null && host != null) {
         try {
           BipoPushStore.pointCurrentAt(target)
           // Images keep the same file:// URI across versions (…/current/drawable-*/…), so drop the

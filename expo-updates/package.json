@@ -1,0 +1,4 @@
+{
+  "main": "../dist/compat/expo-updates.js",
+  "types": "../dist/compat/expo-updates.d.ts"
+}
