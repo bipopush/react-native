@@ -229,6 +229,13 @@ public final class BipoPushStore: NSObject {
     registerFonts()
   }
 
+  /// A bundle applied right away starts in this process, so this is its first launch: if it crashes, the next one
+  /// rolls back. Not counted in the background, where it draws nothing. Call on the main thread.
+  static func countReload() {
+    guard pendingVerification, pendingBoots == 0, UIApplication.shared.applicationState != .background else { return }
+    pendingBoots = 1
+  }
+
   /// Registers the fonts the JS bundle requires (.ttf / .otf) so `fontFamily` works with no native font
   /// setup: from the active release, or from the app's `assets/` folder when running the embedded bundle.
   static func registerFonts() {

@@ -2,7 +2,7 @@
 
 # @bipopush/react-native
 
-[![npm version](https://img.shields.io/npm/v/@bipopush/react-native.svg?label=npm)](https://www.npmjs.com/package/@bipopush/react-native) [![cli version](https://img.shields.io/npm/v/@bipopush/cli.svg?label=cli)](https://www.npmjs.com/package/@bipopush/cli) ![Platforms: iOS and Android](https://img.shields.io/badge/platforms-iOS%20%7C%20Android-lightgrey.svg) [![Docs](https://img.shields.io/badge/docs-app.bipopush.com-lightgrey.svg)](https://app.bipopush.com/docs) [![License: BipoPush](https://img.shields.io/badge/license-BipoPush-lightgrey.svg)](LICENSE)
+[![npm version](https://img.shields.io/npm/v/@bipopush/react-native.svg?label=npm)](https://www.npmjs.com/package/@bipopush/react-native) [![cli version](https://img.shields.io/npm/v/@bipopush/cli.svg?label=cli)](https://www.npmjs.com/package/@bipopush/cli) ![Platforms: iOS and Android](https://img.shields.io/badge/platforms-iOS%20%7C%20Android-lightgrey.svg) [![Docs](https://img.shields.io/badge/docs-bipopush.com-lightgrey.svg)](https://bipopush.com/docs) [![License: BipoPush](https://img.shields.io/badge/license-BipoPush-lightgrey.svg)](LICENSE)
 
 Over-the-air (OTA) updates for React Native and Expo apps, with [BipoPush](https://bipopush.com). An alternative to CodePush and EAS Update.
 
@@ -67,7 +67,7 @@ Add the small native hook to `AppDelegate.swift` and `MainApplication.kt`. `npx 
 
 - `sync()`, `useUpdater()`, `rollback()`, `getInfo()`, `<VersionLabel />` for manual control
 - Drop-in replacements: `@bipopush/react-native/codepush` and `@bipopush/react-native/expo-updates`
-- Docs: https://app.bipopush.com/docs
+- Docs: https://bipopush.com/docs
 - For AI coding agents: https://bipopush.com/llms-full.txt
 - Website: https://bipopush.com · contact@bipopush.com
 

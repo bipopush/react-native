@@ -287,6 +287,25 @@ object BipoPushStore {
   }
 
   /**
+   * A bundle applied right away starts in this process, so this is its first launch: if it crashes, the next one
+   * rolls back. Not counted in the background, where it may never draw. A process restart counts by itself.
+   */
+  @Synchronized
+  fun countReload(onScreen: Boolean) {
+    if (!onScreen || launchCounted || !pendingVerification) return
+    launchCounted = true
+    pendingBoots += 1
+  }
+
+  /** The reload didn't happen: the process restarts instead, and the new one counts its own launch. */
+  @Synchronized
+  fun uncountReload() {
+    if (!launchCounted || !pendingVerification) return
+    launchCounted = false
+    pendingBoots = 0
+  }
+
+  /**
    * Once per process, when React Native asks for the bundle: a bundle still waiting for `notifyAppReady()` after
    * an earlier launch that showed a screen crashed or hung, so go back to the previous one; otherwise a bundle
    * downloaded for "next launch" starts now.

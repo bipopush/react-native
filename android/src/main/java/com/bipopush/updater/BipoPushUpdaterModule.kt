@@ -15,6 +15,7 @@ import com.facebook.react.bridge.ReadableArray
 import com.facebook.react.bridge.ReadableMap
 import com.facebook.react.bridge.ReadableType
 import com.facebook.react.bridge.UiThreadUtil
+import com.facebook.react.common.LifecycleState
 import java.io.File
 import java.net.HttpURLConnection
 import java.net.URL
@@ -463,10 +464,12 @@ class BipoPushUpdaterModule(private val reactContext: ReactApplicationContext) :
           // Images keep the same file:// URI across versions (…/current/drawable-*/…), so drop the
           // decoded copies, or the reloaded bundle would show the previous version's images.
           clearImageCaches()
+          BipoPushStore.countReload(reactContext.lifecycleState == LifecycleState.RESUMED)
           host.reload("BipoPush $reason")
           return@runOnUiThread
         } catch (e: Exception) {
           Log.w("BipoPush", "in-place reload failed, restarting", e)
+          BipoPushStore.uncountReload()
         }
       }
       restartProcess()

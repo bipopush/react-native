@@ -413,6 +413,7 @@ final class BipoPushUpdater: NSObject {
 
   private static func reload(_ reason: String) {
     DispatchQueue.main.async {
+      BipoPushStore.countReload()
       RCTTriggerReloadCommandListeners("BipoPush \(reason)")
     }
   }
