@@ -47,6 +47,50 @@ export default function App() {
 }
 ```
 
+Want to ask people first? Use `<BipoUpdate />` instead of the hook. It shows a bottom sheet with **Install** and **Later**, and installs mandatory updates right away:
+
+```tsx
+import { BipoUpdate } from "@bipopush/react-native";
+
+export default function App() {
+  return (
+    <>
+      <Root />
+      <BipoUpdate />
+    </>
+  );
+}
+```
+
+Every app has its own look: `styles` takes React Native styles, typed as `BipoUpdateStyles`, and yours win over the default ones. `texts` changes the words.
+
+```tsx
+<BipoUpdate
+  texts={{ ready: "New version", install: "Get it", later: "Not now" }}
+  styles={{
+    container: { backgroundColor: "rgba(0, 0, 0, 0.6)" },
+    card: { backgroundColor: "#fffbeb", borderRadius: 16, padding: 24 },
+    title: { color: "#78350f", fontFamily: "Georgia", fontSize: 24, fontWeight: "600" },
+    subtitle: { color: "#92400e", fontSize: 15 },
+    primaryButton: { backgroundColor: "#d97706", borderRadius: 12, borderWidth: 1, borderColor: "#92400e" },
+    primaryButtonText: { color: "#ffffff", fontWeight: "700" },
+    secondaryButton: { marginTop: 8 },
+    secondaryButtonText: { color: "#92400e" },
+  }}
+/>
+```
+
+| Part | Style of | What it is |
+|---|---|---|
+| `container` | `View` | The dimmed area behind the sheet |
+| `card` | `View` | The sheet itself: background, padding, radius, border |
+| `title` | `Text` | Color, font family, size, weight |
+| `subtitle` | `Text` | The line under the title |
+| `primaryButton` | `View` | Install, Updating and OK |
+| `primaryButtonText` | `Text` | Its text; the spinner takes the same color |
+| `secondaryButton` | `View` | Later |
+| `secondaryButtonText` | `Text` | Its text |
+
 Ship one store build with it. From then on, publish an update whenever your JavaScript changes:
 
 ```bash

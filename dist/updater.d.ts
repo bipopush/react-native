@@ -111,7 +111,7 @@ export type SyncResult = {
 };
 /**
  * Full cycle: check → download → (optionally) apply. Returns what happened. Meant for a "check for updates"
- * button: one runs at a time (tapping again meanwhile gets the same result, with one download and one restart),
+ * button: one runs at a time (pressing again meanwhile gets the same result, with one download and one restart),
  * and for 10 seconds after "up to date" it answers that again without reaching the server.
  */
 export declare function sync(opts?: UpdaterOptions & {
