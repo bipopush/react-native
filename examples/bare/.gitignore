@@ -1,0 +1,23 @@
+node_modules/
+.DS_Store
+
+# iOS
+build/
+DerivedData/
+Pods/
+xcuserdata/
+*.jsbundle
+.xcode.env.local
+
+# Android
+.gradle/
+.cxx/
+.idea/
+.kotlin/
+local.properties
+*.keystore
+!debug.keystore
+
+# Signing key: whoever has it can sign updates for your app
+keys/
+*.pem

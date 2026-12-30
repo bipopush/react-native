@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "BipoPush Example",
+    "slug": "bipopush-example",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bipopush.expodemo"
+    },
+    "android": {
+      "package": "com.bipopush.expodemo"
+    },
+    "scheme": "bipoexpo",
+    "plugins": [
+      "@bipopush/react-native"
+    ]
+  }
+}
