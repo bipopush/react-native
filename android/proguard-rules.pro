@@ -1,1 +1,0 @@
--keep class com.bipopush.updater.Core { native <methods>; }

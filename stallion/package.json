@@ -1,4 +1,0 @@
-{
-  "main": "../dist/compat/stallion.js",
-  "types": "../dist/compat/stallion.d.ts"
-}
