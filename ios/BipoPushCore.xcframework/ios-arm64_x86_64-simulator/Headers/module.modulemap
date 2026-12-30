@@ -1,0 +1,4 @@
+module BipoPushCore {
+  header "patch.h"
+  export *
+}

@@ -1,0 +1,4 @@
+{
+  "main": "../dist/metro.js",
+  "types": "../dist/metro.d.ts"
+}

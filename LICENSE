@@ -1,0 +1,37 @@
+BipoPush Software License
+
+Copyright (c) 2026 BipoPush. All rights reserved.
+
+This software (the "Software") is licensed, not sold, under these terms and the BipoPush Terms of Service
+(https://bipopush.com/terms). By installing or using the Software you accept them.
+
+1. License. While you have a BipoPush account and follow these terms, BipoPush grants you a limited,
+   non-exclusive, non-transferable, revocable license to install and use the Software to deliver
+   over-the-air updates through the BipoPush service.
+
+2. Your apps. You may include the Software, in the form BipoPush distributes it, in the apps you build and
+   distribute it to end users as part of those apps. End users may run it inside your apps. They get no other
+   rights to the Software.
+
+3. Restrictions. You may not, and may not let others:
+   a. copy, modify, adapt or create derivative works of the Software, except as needed for section 2;
+   b. decompile, disassemble, deobfuscate or otherwise reverse engineer the Software, except where the law
+      allows it despite this restriction;
+   c. use the Software with any service other than BipoPush, or to build a competing product or service;
+   d. distribute, sublicense, rent or publish the Software other than inside your apps as in section 2;
+   e. remove or change any notice in the Software.
+
+4. Third-party software. Parts of the Software are covered by their own licenses, listed in the
+   THIRD_PARTY_NOTICES file where present. Those licenses apply to those parts.
+
+5. Termination. This license ends automatically if you breach these terms or your BipoPush account ends. Copies
+   of your apps already distributed to end users may keep running.
+
+6. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT, TO THE EXTENT THE LAW ALLOWS.
+
+7. Limitation of liability. To the extent the law allows, BipoPush is not liable for any indirect, incidental,
+   special or consequential damages arising from the Software, and its total liability is limited as in the
+   BipoPush Terms of Service.
+
+Questions: contact@bipopush.com
